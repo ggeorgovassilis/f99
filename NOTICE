@@ -1,0 +1,8 @@
+F99 Flight Simulator
+Copyright (C) 2026
+
+This project is licensed under the GNU General Public License v3.
+
+THIRD-PARTY ACKNOWLEDGEMENTS:
+-----------------------------
+- Open Watcom C/C++ Compiler: This project was built using the Open Watcom compiler. Portions of the resulting binary may contain compiled code from the Open Watcom runtime libraries, which are governed by the Sybase Open Watcom Public License version 1.0.

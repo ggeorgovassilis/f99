@@ -1,0 +1,20 @@
+{
+    "configurations": [
+        {
+            "name": "DOS",
+            "includePath": [
+                "${workspaceFolder}/source/**",
+                "${workspaceFolder}/watcom/h"
+            ],
+            "defines": [
+                "__MSDOS__",
+                "__WATCOMC__",
+                "__VSCODE__"
+            ],
+            "compilerPath": "${workspaceFolder}/watcom/binl/wcc",
+            "cStandard": "c23",
+            "intelliSenseMode": "msvc-x86"
+        }
+    ],
+    "version": 4
+}

@@ -1,0 +1,4 @@
+serial.log
+*.err
+target/
+watcom
